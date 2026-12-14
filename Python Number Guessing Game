@@ -1,0 +1,26 @@
+A beginner Python project created to practice programming fundamentals.
+
+About
+
+In this game, the computer chooses a random number between 1 and 20, and the player tries to guess it.
+
+Concepts Used
+
+Python functions
+
+Random module
+
+While loops
+
+Conditional statements
+
+User input
+
+Project File
+
+functional_programming.py
+
+Status
+
+This is a learning project and is still under development.
+
