@@ -1,6 +1,6 @@
 A beginner Python project created to practice programming fundamentals.
 
-About
+About:
 
 In this game, the computer chooses a random number between 1 and 20, and the player tries to guess it.
 
@@ -20,7 +20,7 @@ Project File
 
 functional_programming.py
 
-Status
+Status:
 
 This is a learning project and is still under development.
 
