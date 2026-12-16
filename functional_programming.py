@@ -1,10 +1,10 @@
 import random 
 
 def welcome():
-    print("wlcome to this bad game!")
-    print("I will guess a number between 1 and 100 and")
+    print("wlcome to this funny game, i hope you like it.")
+    print("I will guess a number between 1 and 20 and")
     print("you have to guess it...")
-    print("go go go, come on baby")
+    print("go go go...)
     print()
 
 
